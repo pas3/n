@@ -1,0 +1,17 @@
+CACHE MANIFEST
+# Bashir Electronic - nexHEN payload revision 2026-12-26
+
+CACHE:
+nexHEN.bin
+index.html
+bashir.html
+bashir/kernel.js
+bashir/main.js
+bashir/misc.js
+bashir/userland.js
+bashir/worker.js
+bashir/ps4/afterglow.js
+bashir/ps4/impl.js
+
+NETWORK:
+*

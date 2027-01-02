@@ -1,0 +1,12 @@
+CACHE MANIFEST
+# Bashir Electronic - 6.72 - removed external SVG/CSS cache entries - 2027-01-02
+
+CACHE:
+../nexHEN.bin
+index.html
+jb.js
+exp_loader.js
+exploit_init.js
+
+NETWORK:
+*
